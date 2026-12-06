@@ -119,7 +119,7 @@ nav_order: 2
     <div class="experience-entries">
       <article class="experience-entry" aria-labelledby="experience-release">
         <div>
-          <h3 class="experience-title" id="experience-release"><a href="{{ '/assets/pdf/release-agent-ir.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">ReLease Agent</a></h3>
+          <h3 class="experience-title" id="experience-release"><a href="{{ '/assets/pdf/release-agent-seoul-chatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">ReLease Agent</a></h3>
           <p class="experience-role">Founder · Seoul, South Korea</p>
         </div>
         <span class="experience-date"><time datetime="2025-01">Jan 2025</time> – Present</span>
